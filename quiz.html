@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الاختبار | فحص النسج العملي اسنان</title>
+  <meta name="description" content="أسئلة اختبار الأنسجة — اسم النسيج ومكان تواجده.">
+  <meta name="theme-color" content="#0e0e10">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="quiz">
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 5.3c-1.7-1.2-4.2-1.8-6.1-1C3.5 5.2 2.6 7.9 3.1 10.4c.5 2.3 1.8 4.3 2.4 6.6.5 1.7.9 4.3 2.6 4.3 1.5 0 1.9-2.8 2.7-4.6.5-1.1 1.4-1.9 3.2-1.9s2.7.8 3.2 1.9c.8 1.8 1.2 4.6 2.7 4.6 1.7 0 2.1-2.6 2.6-4.3.6-2.3 1.9-4.3 2.4-6.6.5-2.5-.4-5.2-2.8-6.1-1.9-.8-4.4-.2-6.1 1z"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>فحص النسج العملي</strong>
+          <small>Histology — Dental</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <a href="index.html" class="nav-link">الرئيسية</a>
+        <a href="start.html" class="nav-link">ابدأ الاختبار</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container quiz-page">
+    <div class="quiz-top">
+      <div class="quiz-meta">
+        <span class="quiz-part" id="partPill"></span>
+        <span class="quiz-count" id="quizCount"></span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="تقدم الاختبار" aria-valuemin="0" aria-valuemax="100">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <article class="q-card" id="qCard" aria-live="polite">
+      <div class="q-head">
+        <span class="q-type" id="qType"></span>
+        <h2 class="q-prompt" id="qPrompt"></h2>
+      </div>
+
+      <div class="q-body">
+        <div class="q-image-wrap">
+          <img id="qImage" src="" alt="" draggable="false">
+        </div>
+
+        <div id="options" class="options" role="radiogroup" aria-label="الخيارات"></div>
+      </div>
+    </article>
+
+    <div class="quiz-nav">
+      <button type="button" class="btn btn-ghost" id="prevBtn">السابق</button>
+      <button type="button" class="btn btn-primary" id="nextBtn" disabled>التالي</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>فحص النسج العملي اسنان</span>
+      <span class="mono">HISTOLOGY · DENTAL</span>
+      <span class="footer-credit">إعداد: فئة ثالثة</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/quiz-core.js"></script>
+  <script src="assets/js/quiz.js"></script>
+</body>
+</html>

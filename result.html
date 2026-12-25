@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>النتيجة | فحص النسج العملي اسنان</title>
+  <meta name="description" content="نتيجتك في اختبار الأنسجة مع مراجعة كاملة للإجابات الصحيحة.">
+  <meta name="theme-color" content="#0e0e10">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="result">
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 5.3c-1.7-1.2-4.2-1.8-6.1-1C3.5 5.2 2.6 7.9 3.1 10.4c.5 2.3 1.8 4.3 2.4 6.6.5 1.7.9 4.3 2.6 4.3 1.5 0 1.9-2.8 2.7-4.6.5-1.1 1.4-1.9 3.2-1.9s2.7.8 3.2 1.9c.8 1.8 1.2 4.6 2.7 4.6 1.7 0 2.1-2.6 2.6-4.3.6-2.3 1.9-4.3 2.4-6.6.5-2.5-.4-5.2-2.8-6.1-1.9-.8-4.4-.2-6.1 1z"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>فحص النسج العملي</strong>
+          <small>Histology — Dental</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <a href="index.html" class="nav-link">الرئيسية</a>
+        <a href="start.html" class="nav-link">ابدأ الاختبار</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page result-page">
+    <section class="result-hero" aria-label="ملخص النتيجة">
+      <div class="result-main">
+        <p class="kicker">Result <span class="ar">— نتيجتك</span></p>
+        <h1 id="resultTitle">—</h1>
+        <p class="result-msg" id="resultMsg"></p>
+
+        <ul class="result-meta" id="resultBadges"></ul>
+
+        <div class="result-stats">
+          <div class="stat"><span>النسبة</span><strong id="statPct">—</strong></div>
+          <div class="stat"><span>الوقت المستغرق</span><strong id="statTime">—</strong></div>
+          <div class="stat"><span>الترتيب العام</span><strong id="statRank">—</strong></div>
+          <div class="stat"><span>ترتيب الفئة</span><strong id="statRankSection">—</strong></div>
+        </div>
+
+        <div id="saveStatus" class="status" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="score-figure" id="scoreFigure" role="img" aria-label="النتيجة">
+        <p class="score-label">SCORE</p>
+        <p class="score-number">
+          <strong id="scoreBig">0</strong><span>/<span id="scoreTotal">30</span></span>
+        </p>
+        <p class="score-caption">إجابة صحيحة</p>
+        <div class="score-track"><span id="scoreFill"></span></div>
+      </div>
+    </section>
+
+    <div class="result-actions">
+      <a href="start.html" class="btn btn-primary btn-lg">إعادة الاختبار</a>
+      <a href="index.html" class="btn btn-ghost btn-lg">لوحة الصدارة</a>
+    </div>
+
+    <section aria-label="مراجعة الإجابات">
+      <div class="review-head">
+        <div>
+          <h2>مراجعة الإجابات</h2>
+          <p>الإجابة الصحيحة ظاهرة تحت كل سؤال — راجع الأخطاء وحاول مرة ثانية.</p>
+        </div>
+        <div class="tabs" id="reviewTabs" role="tablist" aria-label="تصفية المراجعة">
+          <button type="button" class="tab active" data-filter="all" role="tab" aria-selected="true">جميع الأسئلة</button>
+          <button type="button" class="tab" data-filter="wrong" role="tab" aria-selected="false">الأخطاء فقط <span id="wrongCount"></span></button>
+        </div>
+      </div>
+      <div id="reviewList" class="review-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>فحص النسج العملي اسنان</span>
+      <span class="mono">HISTOLOGY · DENTAL</span>
+      <span class="footer-credit">إعداد: فئة ثالثة</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/quiz-core.js"></script>
+  <script src="assets/js/result.js"></script>
+</body>
+</html>

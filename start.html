@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ابدأ الاختبار | فحص النسج العملي اسنان</title>
+  <meta name="description" content="اكتب اسمك، اختر فئتك والجزء الذي تريد التمرّن عليه، وابدأ اختبار الأنسجة.">
+  <meta name="theme-color" content="#0e0e10">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="start">
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 5.3c-1.7-1.2-4.2-1.8-6.1-1C3.5 5.2 2.6 7.9 3.1 10.4c.5 2.3 1.8 4.3 2.4 6.6.5 1.7.9 4.3 2.6 4.3 1.5 0 1.9-2.8 2.7-4.6.5-1.1 1.4-1.9 3.2-1.9s2.7.8 3.2 1.9c.8 1.8 1.2 4.6 2.7 4.6 1.7 0 2.1-2.6 2.6-4.3.6-2.3 1.9-4.3 2.4-6.6.5-2.5-.4-5.2-2.8-6.1-1.9-.8-4.4-.2-6.1 1z"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>فحص النسج العملي</strong>
+          <small>Histology — Dental</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <a href="index.html" class="nav-link">الرئيسية</a>
+        <a href="start.html" class="nav-link active" aria-current="page">ابدأ الاختبار</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <div class="setup-wrap">
+      <div class="page-head">
+        <p class="kicker">Setup <span class="ar">— قبل ما نبدأ</span></p>
+        <h1>الاستعداد للاختبار</h1>
+        <p>اكتب اسمك، اختر فئتك والجزء اللي بدك تتدرّب عليه — ثلاث خطوات وبتبدأ.</p>
+      </div>
+
+      <div id="resumeBanner" class="resume-banner hidden"></div>
+
+      <form id="setupForm" class="setup-card" novalidate>
+        <fieldset class="field">
+          <legend><span class="step">01</span> الاسم</legend>
+          <input id="studentName" name="studentName" class="text-input" type="text" maxlength="40"
+                 placeholder="اكتب اسمك الكامل" autocomplete="name" required>
+          <p class="field-error hidden" id="nameError"></p>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend><span class="step">02</span> الفئة</legend>
+          <div id="sectionPicker" class="chip-grid" role="radiogroup" aria-label="اختر الفئة"></div>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend><span class="step">03</span> الجزء</legend>
+          <div id="partPicker" class="part-grid" role="radiogroup" aria-label="اختر الجزء"></div>
+        </fieldset>
+
+        <ul class="setup-notes" aria-label="معلومات الاختبار">
+          <li>٣٠ سؤالًا · ١٥ اسم + ١٥ موقع</li>
+          <li>بدون مؤقت</li>
+          <li>الإجابات الصحيحة تظهر في النهاية فقط</li>
+          <li>إعادة الاختبار مسموحة</li>
+        </ul>
+
+        <div class="setup-submit">
+          <p class="field-error hidden" id="formError" role="alert"></p>
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="startBtn">ابدأ الاختبار</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>فحص النسج العملي اسنان</span>
+      <span class="mono">HISTOLOGY · DENTAL</span>
+      <span class="footer-credit">إعداد: فئة ثالثة</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/quiz-core.js"></script>
+  <script src="assets/js/start.js"></script>
+</body>
+</html>

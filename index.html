@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>فحص النسج العملي اسنان</title>
+  <meta name="description" content="اختبار تفاعلي لمراجعة الأنسجة ومواقعها لطلاب طب الأسنان — لوحة صدارة مباشرة لكل الفئات.">
+  <meta name="theme-color" content="#0e0e10">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 5.3c-1.7-1.2-4.2-1.8-6.1-1C3.5 5.2 2.6 7.9 3.1 10.4c.5 2.3 1.8 4.3 2.4 6.6.5 1.7.9 4.3 2.6 4.3 1.5 0 1.9-2.8 2.7-4.6.5-1.1 1.4-1.9 3.2-1.9s2.7.8 3.2 1.9c.8 1.8 1.2 4.6 2.7 4.6 1.7 0 2.1-2.6 2.6-4.3.6-2.3 1.9-4.3 2.4-6.6.5-2.5-.4-5.2-2.8-6.1-1.9-.8-4.4-.2-6.1 1z"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>فحص النسج العملي</strong>
+          <small>Histology — Dental</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <a href="index.html" class="nav-link active" aria-current="page">الرئيسية</a>
+        <a href="start.html" class="nav-link">ابدأ الاختبار</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="home-top container">
+      <div class="intro">
+        <p class="kicker">Histology · Practical exam <span class="ar">— مراجعة عملية</span></p>
+        <h1>فحص النسج العملي <span class="h1-accent">اسنان</span></h1>
+        <p class="byline">إعداد: فئة ثالثة</p>
+        <p class="intro-desc">
+          اختبر نفسك في أسماء الأنسجة ومواقعها من شرائحك العملية،
+          وراجع أخطاءك بعد كل محاولة — وترتيبك يظهر مباشرة على لوحة الصدارة.
+        </p>
+        <div class="intro-actions">
+          <a href="start.html" class="btn btn-primary btn-lg">
+            ابدأ الاختبار
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          </a>
+          <a href="#how" class="link-quiet">كيف يعمل الاختبار؟</a>
+        </div>
+        <div class="figures" aria-label="أرقام الاختبار">
+          <div class="figure"><strong>30</strong><span>نسيجًا في الملخص</span></div>
+          <div class="figure"><strong>30</strong><span>سؤالًا لكل جزء</span></div>
+          <div class="figure"><strong>2</strong><span>جزءان مستقلان</span></div>
+        </div>
+      </div>
+
+      <section class="board" aria-label="لوحة الصدارة">
+        <header class="board-head">
+          <div>
+            <p class="board-kicker">LEADERBOARD</p>
+            <h2>لوحة الصدارة</h2>
+          </div>
+          <div class="board-live">
+            <span class="live-tag" id="livePill"><span class="live-square" aria-hidden="true"></span> تحديث تلقائي</span>
+            <span class="board-updated" id="lastUpdated"></span>
+            <button type="button" id="refreshBtn" class="icon-btn" title="تحديث الآن" aria-label="تحديث لوحة الصدارة">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+            </button>
+          </div>
+        </header>
+
+        <div class="board-bar">
+          <div class="tabs" id="sectionTabs" role="tablist" aria-label="تصفية حسب الفئة">
+            <button type="button" class="tab active" data-filter="all" role="tab" aria-selected="true">الكل</button>
+            <button type="button" class="tab" data-filter="1" role="tab" aria-selected="false">فئة ١</button>
+            <button type="button" class="tab" data-filter="2" role="tab" aria-selected="false">فئة ٢</button>
+            <button type="button" class="tab" data-filter="3" role="tab" aria-selected="false">فئة ٣</button>
+            <button type="button" class="tab" data-filter="4" role="tab" aria-selected="false">فئة ٤</button>
+          </div>
+          <span class="board-total" id="boardTotal"></span>
+        </div>
+
+        <div id="lbNotice" class="board-notice" role="status" aria-live="polite"></div>
+
+        <div class="lb-table">
+          <div class="lb-head" id="lbHead" aria-hidden="true">
+            <span>#</span>
+            <span>الطالب</span>
+            <span class="col-part">الجزء</span>
+            <span class="col-section">الفئة</span>
+            <span>الدرجة</span>
+            <span class="col-when">الوقت</span>
+          </div>
+          <div id="lbList" class="lb-list" role="list" aria-label="المتصدرون"></div>
+
+          <div id="lbEmpty" class="empty hidden">
+            <span class="empty-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 6H4a1 1 0 0 0-1 1c0 2 1.5 3.5 4 4M17 6h3a1 1 0 0 1 1 1c0 2-1.5 3.5-4 4"/></svg>
+            </span>
+            <p class="empty-title">لا توجد نتائج بعد</p>
+            <p class="empty-text">كن أول من يتصدّر — ابدأ الاختبار وستظهر نتيجتك هنا مباشرة.</p>
+            <a href="start.html" class="btn btn-primary">ابدأ الاختبار</a>
+          </div>
+        </div>
+
+        <footer class="board-foot">
+          <span>الترتيب: أعلى درجة أولًا، ثم الأحدث عند التعادل.</span>
+          <a href="start.html" class="board-foot-link">أضف نتيجتك ←</a>
+        </footer>
+      </section>
+    </section>
+
+    <section id="how" class="section container" aria-labelledby="howTitle">
+      <div class="section-head">
+        <div>
+          <p class="kicker">How it works <span class="ar">— طريقة الاختبار</span></p>
+          <h2 id="howTitle">ثلاث خطوات فقط</h2>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step-item">
+          <span class="step-num">01</span>
+          <h3 class="step-title">اختر فئتك والجزء</h3>
+          <p class="step-text">اكتب اسمك، حدّد فئتك (١–٤)، واختر الجزء الأول أو الثاني — كل جزء ٣٠ سؤالًا مستقلًا.</p>
+        </div>
+        <div class="step-item">
+          <span class="step-num">02</span>
+          <h3 class="step-title">أجب عن ٣٠ سؤالًا</h3>
+          <p class="step-text">لكل شريحة سؤالان: اسم النسيج بخيارات عربية وإنجليزية، ومكان تواجده بخيارات عربية. بدون مؤقت.</p>
+        </div>
+        <div class="step-item">
+          <span class="step-num">03</span>
+          <h3 class="step-title">راجع النتيجة وترتيبك</h3>
+          <p class="step-text">تظهر النتيجة والإجابات الصحيحة بعد الإنهاء فقط، وتُحفظ تلقائيًا في لوحة الصدارة — وإعادة الاختبار مسموحة دائمًا.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="partsTitle">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Contents <span class="ar">— محتويات الاختبار</span></p>
+          <h2 id="partsTitle">الجزءان</h2>
+        </div>
+        <p class="section-desc">٣٠ شريحة · ٦٠ سؤالًا</p>
+      </div>
+      <div class="parts-list">
+        <div class="part-row">
+          <span class="part-key">PART 01</span>
+          <div>
+            <h3 class="part-name">الظهارات + الأنسجة الضامة</h3>
+            <p class="part-desc">الظهارات البسيطة والمطبقة والانتقالية، والأنسجة الضامة الرخوة والمخاطية والشبكية والشحمية.</p>
+          </div>
+          <span class="part-count">٣٠ سؤالًا · ١٥ نسيجًا</span>
+        </div>
+        <div class="part-row">
+          <span class="part-key">PART 02</span>
+          <div>
+            <h3 class="part-name">الضام الكثيف، الغضاريف، العظام، العضلات، الأعصاب</h3>
+            <p class="part-desc">النسيج الضام الكثيف المنتظم وغير المنتظم، الغضاريف الثلاثة، العظام، أنواع العضلات، والأنسجة العصبية.</p>
+          </div>
+          <span class="part-count">٣٠ سؤالًا · ١٥ نسيجًا</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>فحص النسج العملي اسنان</span>
+      <span class="mono">HISTOLOGY · DENTAL</span>
+      <span class="footer-credit">إعداد: فئة ثالثة</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
